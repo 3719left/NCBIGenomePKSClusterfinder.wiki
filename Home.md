@@ -1,6 +1,6 @@
 Welcome to the NCBIGenomePKSClusterfinder wiki!
 
---Head--
+#Script Head
 #!/bin/bash
 #Use this script with caution, 'right' outcome is not guarranteed!!!
 #This script should be used under a Unix-like system(eg, Ubuntu) with HMMER, python3 and perl installed.
