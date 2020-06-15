@@ -1,0 +1,1 @@
+./PKSclusterfinder.sh PfamA.hmm KSN.hmm KSC.hmm GCF_000224925.1_ASM22492v1_protein.faa GCF_000224925.1_ASM22492v1_feature_table.txt output
